@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+dist/
+publish/
+Release/
+*.exe
+*.pdb
+*.user
+*.suo
+.vs/
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
