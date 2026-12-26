@@ -10,6 +10,10 @@ system light/dark theme. It is a WPF application on .NET 8, published as a singl
 ![.NET](https://img.shields.io/badge/.NET-8.0%20WPF-512BD4)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## Screenshot
+
+![USB Formatter](screenshot.png)
+
 ## Features
 
 - **Device list** — removable drives with model, drive letter and capacity (`Model (E:) [29.8 GB]`).
