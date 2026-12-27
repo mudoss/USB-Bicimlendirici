@@ -1,6 +1,6 @@
 # USB Bicimlendirici
 
-![Screenshot](screenshot.png)
+![Preview](screenshot.png)
 
 USB Bicimlendirici is a clean dark-themed USB drive formatting tool for Windows.
 
@@ -14,6 +14,12 @@ USB Bicimlendirici is a simple, safe utility designed to format USB flash drives
 - **🔌 Drive Detection**: Automatically detects connected USB storage devices.
 - **⚙️ Formatting Options**: Quick and full formatting support.
 - **🌙 Modern Dark WPF UI**: Clean and straightforward interface.
+
+---
+
+## Screenshots / Previews
+
+![Preview](screenshot.png)
 
 ---
 
