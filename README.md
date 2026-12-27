@@ -1,32 +1,27 @@
-# USB Bicimlendirici (USB Formatter)
+# USB Bicimlendirici
 
-A small, dark-themed USB drive and memory card formatter for Windows, written in C# on .NET 8 (WPF) and published as
-a single self-contained EXE. English interface; follows the Windows 10 / Windows 11 look, accent colour and theme.
+USB Bicimlendirici is a clean dark-themed USB drive formatting tool for Windows.
 
-![USB Formatter](screenshot.png)
+## What It Is Used For
+USB Bicimlendirici is a simple, safe utility designed to format USB flash drives and external storage devices quickly and efficiently.
 
-## Features
+---
 
-- Device list: removable drives with model, drive letter and capacity
-- Partition scheme (MBR / GPT), file system (FAT32, exFAT, NTFS …), volume label, cluster size
-- Quick format and default toggles
-- Runs its own helper elevated (UAC once) instead of asking you to restart as administrator
-- Dark dialogs matching the main window
+## Program Features
 
-## Download
+- **🔌 Drive Detection**: Automatically detects connected USB storage devices.
+- **⚙️ Formatting Options**: Quick and full formatting support.
+- **🌙 Modern Dark WPF UI**: Clean and straightforward interface.
 
-Grab **`USB-Bicimlendirici.exe`** from the [Releases](https://github.com/mudoss/USB-Bicimlendirici/releases) page.
+---
 
-> Formatting destroys everything on the selected device. Check the drive letter and capacity before pressing Start.
+## How to Use
 
-## Build
+1. Insert your USB drive and launch USB Bicimlendirici.
+2. Select your drive from the dropdown list.
+3. Choose format parameters and click **Format**.
 
-```powershell
-dotnet publish FormatUSB.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o dist
-```
-
-(requires the .NET 8 SDK; `derle.bat` does the same) → `dist\USBFormatter.exe`.
+---
 
 ## License
-
-[MIT](LICENSE)
+MIT License
