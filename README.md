@@ -1,5 +1,7 @@
 # USB Bicimlendirici
 
+![Screenshot](screenshot.png)
+
 USB Bicimlendirici is a clean dark-themed USB drive formatting tool for Windows.
 
 ## What It Is Used For
