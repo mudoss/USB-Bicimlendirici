@@ -12,6 +12,11 @@ USB Bicimlendirici is a simple, safe utility designed to format USB flash drives
 - **🔌 Drive Detection**: Automatically detects connected USB storage devices.
 - **⚙️ Formatting Options**: Quick and full formatting support.
 - **🌙 Modern Dark WPF UI**: Clean and straightforward interface.
+- **💽 File systems**: FAT32, exFAT or NTFS; the setup suggests FAT32 up to 32 GB and exFAT above.
+- **🧩 Partition scheme & cluster size**: MBR or GPT, default or manual allocation unit size.
+- **🏷️ Volume label & quick format**: name the drive, and choose quick format or a full overwrite.
+- **📊 Progress**: percentage and current step while the drive is formatted; a confirmation is asked before anything is erased.
+- **🌐 Turkish & English** interface in a clean dark window.
 
 ---
 
@@ -26,6 +31,16 @@ USB Bicimlendirici is a simple, safe utility designed to format USB flash drives
 1. Insert your USB drive and launch USB Bicimlendirici.
 2. Select your drive from the dropdown list.
 3. Choose format parameters and click **Format**.
+
+---
+
+## Download & Install
+
+1. Download `USB-Bicimlendirici.exe` from the [Releases](https://github.com/mudoss/USB-Bicimlendirici/releases) page — a single file, nothing to install.
+2. Start it and confirm the administrator prompt (UAC); formatting needs administrator rights.
+3. Requires 64-bit Windows 10 or 11 — everything .NET needs is included in the exe.
+
+Formatting erases everything on the selected drive — double-check the drive letter before pressing **Format**.
 
 ---
 
